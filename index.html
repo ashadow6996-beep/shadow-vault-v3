@@ -65,7 +65,7 @@ async function loadCloudAssets(){
    const title=r.title ?? r.Title ?? 'Untitled artwork';
    const categoryName=r.category ?? r.Category ?? 'Abstract';
    const free=(r.is_free ?? r.Is_Free ?? false)===true;
-   const amount=Number(r.price ?? r.Price ?? 0);
+   const amount=Number(r.price_fcfa ?? 0);
    const image=r.image_url ?? r.Image_URL ?? '';
    return {id:'cloud-'+(r.id ?? i),title:String(title),category:String(categoryName),price:free||amount===0?'FREE':amount+' FCFA',so:0,img:String(image),description:String(r.description ?? r.Description ?? ''),isCloud:true};
   }).filter(p=>p.img.startsWith('https://')||p.img.startsWith('http://'));
