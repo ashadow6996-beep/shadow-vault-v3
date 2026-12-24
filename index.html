@@ -93,7 +93,7 @@ $('menuBtn').onclick=()=>$('menu').classList.toggle('open');$('explore').onclick
 document.querySelectorAll('[data-view]').forEach(el=>el.addEventListener('click',()=>setView(el.dataset.view)));
 $('search').addEventListener('input',render);$('gallerySearch').addEventListener('input',render);
 $('previewHeart').onclick=()=>{if(selected){toggleFav(selected.id);$('previewHeart').textContent=favorites.has(selected.id)?'♥':'♡';$('previewHeart').style.color=favorites.has(selected.id)?'#db71ff':'';}};
-$('downloadBtn').onclick = async () => {if (!response.ok) {throw new Error('Image could not be retrieved.');}const blob = await response.blob();const a = document.createElement('a');a.href = imageURL;a.download = 'Shadow-Vault-Wallpaper.jpg';document.body.appendChild(a);a.click();a.remove();setTimeout(() =>URL.revokeObjectURL(imageURL), 10000);note.textContent = 'Download started! Check your Chrome downloads.';} catch (error) {note.textContent = 'Download failed.Please check the image URL or storage permissions.';}};
+$('downloadBtn').onclick = async () => {if (!response.ok) {throw new Error('Image could not be retrieved.');}const blob = await response.blob();const a = document.createElement('a');a.href = imageURL;a.download = 'Shadow-Vault-Wallpaper.jpg';document.body.appendChild(a);a.click();a.remove();setTimeout(() =>URL.revokeObjectURL(imageURL), 10000);note.textContent = 'Download started! Check your Chrome downloads.';} catch (error) {note.textContent = 'Download failed.Please check the image URL or storage permissions.';
   }
 };
   } catch (error) {
