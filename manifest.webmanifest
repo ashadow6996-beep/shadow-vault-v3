@@ -1,0 +1,19 @@
+
+{
+  "name": "Shadow Vault",
+  "short_name": "Shadow Vault",
+  "description": "Your world. Your style.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080610",
+  "theme_color": "#080610",
+  "icons": [
+    {
+      "src": "./a_sleek_high_contrast_futuristic_neon_glow_digi-1.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
