@@ -93,7 +93,222 @@ $('menuBtn').onclick=()=>$('menu').classList.toggle('open');$('explore').onclick
 document.querySelectorAll('[data-view]').forEach(el=>el.addEventListener('click',()=>setView(el.dataset.view)));
 $('search').addEventListener('input',render);$('gallerySearch').addEventListener('input',render);
 $('previewHeart').onclick=()=>{if(selected){toggleFav(selected.id);$('previewHeart').textContent=favorites.has(selected.id)?'♥':'♡';$('previewHeart').style.color=favorites.has(selected.id)?'#db71ff':'';}};
-$('downloadBtn').onclick=()=>{if(!selected)return;const a=document.createElement('a');a.href=selected.img;a.download=selected.img.split('/').pop();document.body.appendChild(a);a.click();a.remove();$('previewNote').textContent='Download requested. Check your browser downloads; some phones may ask where to save it.';};
+$('downloadBtn').onclick = async () => {if (!response.ok) {throw new Error('Image could not be retrieved.');}const blob = await response.blob();const a = document.createElement('a');a.href = imageURL;a.download = 'Shadow-Vault-Wallpaper.jpg';document.body.appendChild(a);a.click();a.remove();setTimeout(() =>URL.revokeObjectURL(imageURL), 10000);note.textContent = 'Download started! Check your Chrome downloads.';} catch (error) {note.textContent = 'Download failed.Please check the image URL or storage permissions.';}};
+  }
+};
+  } catch (error) {
+
+    a.click();
+    a.remove();
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+    a.href = imageURL;
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+
+    const imageURL = URL.createObjectURL(blob);
+
+
+    const blob = await response.blob();
+    const imageURL = URL.createObjectURL(blob);
+
+    const a = document.createElement('a');
+    a.href = imageURL;
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    }
+
+    const blob = await response.blob();
+    const imageURL = URL.createObjectURL(blob);
+
+      throw new Error('Image could not be retrieved.');
+    }
+
+    const blob = await response.blob();
+    const imageURL = URL.createObjectURL(blob);
+
+    const a = document.createElement('a');
+    a.href = imageURL;
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  if (!selected) return;
+
+  const note = $('previewNote');
+  note.textContent = 'Preparing your download...';
+
+  try {
+    const response = await fetch(selected.img);
+$('downloadBtn').onclick = async () => {
+  if (!selected) return;
+
+  const note = $('previewNote');
+  note.textContent = 'Preparing your download...';
+
+  try {
+    const response = await fetch(selected.img);
+
+    if (!response.ok) {
+      throw new Error('Image could not be retrieved.');
+    }
+
+    const blob = await response.blob();
+    const imageURL = URL.createObjectURL(blob);
+
+    const a = document.createElement('a');
+    a.href = imageURL;
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+
+    setTimeout(() => URL.revokeObjectURL(imageURL), 10000);
+
+    note.textContent = 'Download started! Check your Chrome downloads.';
+  } catch (error) {
+    note.textContent = 'Download failed. Please check the image URL or storage permissions.';
+  }
+};
+
+
+ 
+$('downloadBtn').onclick = async () => {
+  if (!selected) return;
+
+  const note = $('previewNote');
+  note.textContent = 'Preparing your download...';
+
+  try {
+    const response = await fetch(selected.img);
+
+    if (!response.ok) {
+      throw new Error('Image could not be retrieved.');
+    }
+
+    const blob = await response.blob();
+    const imageURL = URL.createObjectURL(blob);
+
+    const a = document.createElement('a');
+    a.href = imageURL;
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+
+    setTimeout(() => URL.revokeObjectURL(imageURL), 10000);
+
+    note.textContent = 'Download started! Check your Chrome downloads.';
+  } catch (error) {
+    note.textContent = 'Download failed. Please check the image URL or storage permissions.';
+  }
+};
+
+$('downloadBtn').onclick = async () => {
+  if (!selected) return;
+
+  const note = $('previewNote');
+  note.textContent = 'Preparing your download...';
+
+  try {
+    const response = await fetch(selected.img);
+
+    if (!response.ok) {
+      throw new Error('Image could not be retrieved.');
+    }
+
+    const blob = await response.blob();
+    const imageURL = URL.createObjectURL(blob);
+
+    const a = document.createElement('a');
+    a.href = imageURL;
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+
+    setTimeout(() => URL.revokeObjectURL(imageURL), 10000);
+
+    note.textContent = 'Download started! Check your Chrome downloads.';
+  } catch (error) {
+    note.textContent = 'Download failed. Please check the image URL or storage permissions.';
+  }
+};
+
+ 
+$('downloadBtn').onclick = async () => {
+  if (!selected) return;
+
+  const note = $('previewNote');
+  note.textContent = 'Preparing your download...';
+
+  try {
+    const response = await fetch(selected.img);
+
+    if (!response.ok) {
+      throw new Error('Image could not be retrieved.');
+    }
+
+    const blob = await response.blob();
+    const imageURL = URL.createObjectURL(blob);
+
+    const a = document.createElement('a');
+    a.href = imageURL;
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+
+    setTimeout(() => URL.revokeObjectURL(imageURL), 10000);
+
+    note.textContent = 'Download started! Check your Chrome downloads.';
+  } catch (error) {
+    note.textContent = 'Download failed. Please check the image URL or storage permissions.';
+  }
+};
+
+$('downloadBtn').onclick = async () => {
+  if (!selected) return;
+
+  const note = $('previewNote');
+  note.textContent = 'Preparing your download...';
+
+  try {
+    const response = await fetch(selected.img);
+
+    if (!response.ok) {
+      throw new Error('Image could not be retrieved.');
+    }
+
+    const blob = await response.blob();
+    const imageURL = URL.createObjectURL(blob);
+
+    const a = document.createElement('a');
+    a.href = imageURL;
+    a.download = 'Shadow-Vault-Wallpaper.jpg';
+
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+
+    setTimeout(() => URL.revokeObjectURL(imageURL), 10000);
+
+    note.textContent = 'Download started! Check your Chrome downloads.';
+  } catch (error) {
+    note.textContent = 'Download failed. Please check the image URL or storage permissions.';
+  }
+};
+
 $('unlockBtn').onclick=()=>{if(!selected)return;if(!selected.so){$('previewNote').textContent='This design is free in the demo. Use Download image to save it.';return;}if(coins<selected.so){$('previewNote').textContent='Not enough demo SO Coins. No payment is available in this prototype.';return;}coins-=selected.so;try{localStorage.setItem('shadowVaultCoins',String(coins));}catch(e){}$('coinBalance').textContent=coins;$('coinBig').textContent=coins;$('previewNote').textContent='Demo unlock only. No real payment or protected download is connected.';};
 function renderSound(){ $('soundToggle').textContent=soundEnabled?'On':'Off'; }
 renderSound();
